@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treino 01</title>
+</head>
+<body>
+    <script>
+        var n1 = Number(prompt('Digite o seu salário:'))
+        var gast = Number(prompt('Digite o valor gasto:'))
+        var gast_total = n1 - gast
+
+        gast_total.toLocaleString('pt-br', {style: 'currency' , currency: 'BRL'}) //Conversao para mostrar o sifrao dos reais, dolar, euro, etc....
+        document.write(`O seu salário de ${n1.toLocaleString('pt-br', {style: 'currency' , currency: 'BRL'})} com seu gasto de ${gast.toLocaleString('pt-br', {style: 'currency' , currency: 'BRL'})}, lhe restaram ${gast_total.toLocaleString('pt-br', {style: 'currency' , currency: 'BRL'})}`)
+        
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+       
+        body{
+            background-color: antiquewhite;
+        }
+    </style>
+</head>
+<body>
+    <h1>Teste de Idade</h1>
+    <script>
+    var idade = Number(prompt('Digite sua idade:'))
+    var anoT = Number(prompt('Digite o ano atual:'))
+    var anoN = Number(prompt('Digite o seu ano de nascimento:'))
+
+    var situa = idade >= 18 ? 'MAIOR' : 'MENOR'
+    var caso1 = ((anoT - anoN) == idade) && (idade >= 18) ? 'Datas correspondetes com sua idade!' : 'As Datas Nao Correspondem com sua idade ou voce é de menor!'
+    var caso2 = (situa == 'MENOR') || ((anoT - anoN) != idade) ? 'Barrado! Datas correspondentes, porém, vocë é de menor.' : 'Liberado!'
+
+    document.write(`<h2>Suas informacoes:</h2>`)
+    document.write(`<strong>Sua idade:</strong> ${idade} <br> <strong>Ano atual:</strong> ${anoT} <br> <strong>Ano de Nascimento:</strong> ${anoN} <br> <strong>Situacao 1:</strong> ${situa} <br>  <strong> Caso 1:</strong> ${caso1} <br> <strong>Caso 2:</strong> ${caso2} <br>`)
+
+    </script>
+</body>
+</html>

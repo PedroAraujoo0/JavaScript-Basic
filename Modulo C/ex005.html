@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeiros Passos</title>
+    <style>
+        body{
+            background-color: rgba(59, 129, 129, 0.555);
+            color: white;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Inciando a parada</h1>
+    <p>Aqui vai o resultado</p>
+    <p class="pp3">Aprendendo a usar o <strong>DOM</strong> </p>
+    <div id="msg">Cliquei no menor aqui</div>
+    <script>
+        var corpo = document.body
+        var p1 = window.document.getElementsByTagName('p')[1]
+        var d = document.getElementById('msg')
+        d.style.background = 'blue'
+        d.innerText = 'Messias ta esperando...'
+        corpo.style.background = 'black'
+
+        document.write(p1.innerHTML)
+
+        var c = document.querySelector('p.pp3')
+        c.innerText = 'Messios'
+        c.style.background = 'blue'
+    </script>
+</body>
+</html>

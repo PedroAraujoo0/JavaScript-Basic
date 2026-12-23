@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela De Login</title>
+    <style>
+        body{
+            margin: 0;
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image:  url('https://t3.ftcdn.net/jpg/15/42/32/32/360_F_1542323292_vpxI2BypeFHgSZUvuSRlJLACFn0yzp6d.jpg');
+            background-position: center center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        main{
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 15px 5px 76px 5px;
+            width: 350px;
+            height: 130px;
+            margin: auto;
+          text-align: center;
+          box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.568);
+          
+            
+             
+        }
+        p#p1{
+            margin-top: 5px;
+            color: aliceblue;
+            font-size: 22px;
+            padding-top: 1px;
+        }
+        p.user{
+           
+            padding: 0px;
+            margin: 0px;
+            color: aliceblue;
+            
+        }
+        input.users0{
+            margin-top: 7px;
+            margin-bottom: 5px;
+            padding: 5px;
+            border: 2px solid black;
+            border-radius: 10px;
+            box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.568);
+        }
+
+    </style>
+</head>
+<body>
+    
+    <main>
+
+    <p id="p1">Seja Bem-Vindo(a)!</p>
+
+    <p class="user">Usuário</p>
+    <input class="users0"  type="text" name="txt1" id="txt1" placeholder="Nome ou Email"> <br>
+    <p class="user">Senha</p>
+    <input class="users0" type="text" name="txt2" id="txt2" placeholder="Senha"> <br>
+    <input type="button" value="Enter" onclick="Enter()">
+    </main>
+    <script>
+        
+    </script>
+</body>
+</html>

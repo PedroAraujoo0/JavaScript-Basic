@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treino 02</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+        body{
+            background-color: antiquewhite;
+            text-align: center;
+        }
+        
+    </style>
+</head>
+<body>
+    <script>
+        var nome = String(prompt('Seja Bem-Vindo(a)! Digite seu nome:'))
+        var data_nasci = String(prompt('Digite sua data de nascimento:(dd/mm/aaaa)'))
+        var idade = Number(prompt('Digite sua idade:'))
+        var salario = Number(prompt('Digite seu salário:'))
+        var cargo = String(prompt('Digite seu cargo:'))
+
+        var dol = 5.75
+        var euro = 6.20
+        var convert = salario / dol
+        var convert2 = salario / euro
+        document.write(`<h1>Seja bem-Vindo(a), ${nome}!!!</h1>`)
+        document.write(`<h2>Aqui estao suas informacoes:</h2>`)
+        document.write(`<strong>Nome:</strong> ${nome} <br> <strong>Data de nascimento:</strong> ${data_nasci} <br><strong> Idade:</strong>${idade} anos <br> <strong>Cargo:</strong> ${cargo} <br> <strong>Salario:</strong> ${salario.toLocaleString('pt-BR', {style: 'currency', currency:'BRL'})} <br>`)
+        document.write(`<strong>Seu salário em DOLAR:</strong>${convert.toLocaleString('pt-BR' , {style:"currency", currency: 'USD'})}<br>`)
+        document.write(`<strong>Seu salário em EURO:</strong>${convert2.toLocaleString('pt-BR' , {style:"currency", currency: 'EUR'})}`)
+    </script>
+</body>
+</html>

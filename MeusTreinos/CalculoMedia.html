@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calcular Media</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+        body{
+            background-color: antiquewhite;
+        }
+    </style>
+</head>
+<body>
+    <script>
+        var nome = String(prompt('Digite seu nome:'))
+        var nota1 = Number(prompt('Digite sua nota da AV1:'))
+        var nota2 = Number(prompt('Digite sua nota da AV2:'))
+        var nota3 = Number(prompt('Digite sua nota da AV3:'))
+        var trabal = String(prompt('Voce entregou algum TRABALHO?(S/N)'))
+        var lista = String(prompt('Voce entregou alguma LISTA?(S/N)'))
+
+        var media = (nota1 + nota2 + nota3)/ 3
+        media = trabal === 'S' || lista === 'S' ? (media + 1) : media
+
+        var situa = media >= 6 ? 'APROVADO' : 'REPROVADO'
+        
+        document.write(`<h1>Seja Bem-Vindo(a), aluno(a) ${nome}!!!</h1>`)
+        document.write(`<h2>Aqui estäo suas informaçoes:</h2>`)
+        document.write(`<strong>Nome:</strong>${nome} <br> <strong>Nota 1</strong>: ${nota1} <br> <strong>Nota 2:</strong> ${nota2}<br> <strong>Nota 3:</strong> ${nota3} <br> <strong>Trabalho:</strong> ${trabal} <br> <strong>Lista:</strong> ${lista} <br> <strong>Media Final:</strong> ${media} <br>  <strong>Situacao:</strong> ${situa}`)
+    </script>
+</body>
+</html>
